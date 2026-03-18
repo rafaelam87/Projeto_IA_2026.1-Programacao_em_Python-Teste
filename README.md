@@ -1,0 +1,1 @@
+# Projeto_IA_2026.1-Programacao_em_Python-Teste
